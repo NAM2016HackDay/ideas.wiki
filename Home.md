@@ -14,15 +14,25 @@ Proposed by @bamford
 Robo-ph is a tool (created at .Astronomy7 by @astrofrog and collaborators) that reads the daily astro-ph abstracts and creates podcasts. It already works quite nicely, but the Apple speech synthesiser's pronunciation of technical words, acronyms and maths is a bit dodgy. I suggest we create a comprehensive set of rules to refine the pronunciation of common terms, to make listening to robo-ph a more pleasurable experience.
 
 
+### Build a Zooniverse project
+Proposed by @bamford
+
+Got a large dataset that needs looking at?  The Zooniverse now makes it easy to (build your own Citizen Science Project](https://www.zooniverse.org/lab).
+
+
 ### Exploring the [ADS API](https://github.com/adsabs/adsabs-dev-api)
 Proposed by @bamford
 
 There are a huge number of things that can be done by hacking on the ADS API!
 
-### Contributing to AstroPy
 
-### Build a Zooniverse project
+### Contributing to [AstroPy](https://github.com/astropy)
+Proposed by @bamford
+
+Fancy contributing to AstroPy? Get help with adding features or [squashing some bugs](https://github.com/astropy/astropy/issues).
+
+
 
 ## People and skills
 
-Steven Bamford (@bamford): Python, data analysis, some web stuff, citizen science
+Steven Bamford (@bamford): Python, data analysis, some web technology, AWS, citizen science, Zooniverse
