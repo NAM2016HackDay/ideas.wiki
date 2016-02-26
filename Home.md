@@ -1,0 +1,26 @@
+# NAM2016 Hack Day ideas
+
+A hack day is what you make of it -- come with random ideas for projects, get started on something you've been wanting to try for ages, apply your skills to help others with their projects, or a bit of everything!
+
+Hack days are very flexible and un(dis?)organised affairs, so many participants won't decide what projects they want to pitch or work on until the day.  However, a bit of planning rarely hurts, so if you've got an idea you want to work on or some skills you want to volunteer, add it to the list below.  Feel free to add your name and comments to any projects that you're interested in.
+
+## Project ideas
+
+### Refining [robo-ph](https://github.com/astrofrog/robo-ph)
+Proposed by @bamford
+
+Robo-ph is a tool (created at .Astronomy7 by @astrofrog and collaborators) that reads the daily astro-ph abstracts and creates podcasts. It already works quite nicely, but the Apple speech synthesiser's pronunciation of technical words, acronyms and maths is a bit dodgy. I suggest we create a comprehensive set of rules to refine the pronunciation of common terms, to make listening to robo-ph a more pleasurable experience.
+
+
+### Exploring the [ADS API](https://github.com/adsabs/adsabs-dev-api)
+Proposed by @bamford
+
+There are a huge number of things that can be done by hacking on the ADS API!
+
+### Contributing to AstroPy
+
+### Build a Zooniverse project
+
+## People and skills
+
+Steven Bamford (@bamford): Python, data analysis, some web stuff, citizen science
