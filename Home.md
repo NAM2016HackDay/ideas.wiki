@@ -32,6 +32,11 @@ Proposed by @bamford
 Fancy contributing to AstroPy? Get help with adding features or [squashing some bugs](https://github.com/astropy/astropy/issues).
 
 
+### Adding more letters (and unicode support) to http://writing.galaxyzoo.org
+Proposed by @bamford
+
+Or perhaps updating / repurposing / automating?
+
 
 ## People and skills
 
