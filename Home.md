@@ -6,7 +6,7 @@ A hack day is what you make of it -- come with random ideas for projects, get st
 
 Hack days are very flexible and un(dis?)organised affairs, so many participants won't decide what projects they want to pitch or work on until the day.  However, a bit of planning rarely hurts, so if you've got an idea you want to work on or some skills you want to volunteer, add it to the list below.  Feel free to add your name and comments to any projects that you're interested in.
 
-_**To edit this page you need to be signed in to GitHub.  If you don't already have an account, it only takes a few seconds to [create one](https://github.com/join) and access to GitHub will be useful for the Hack Day.**_
+_**To edit this page you need to be [signed in](https://github.com/login) to GitHub.  If you don't already have an account, it only takes a few seconds to [create one](https://github.com/join) and access to GitHub will be useful for the Hack Day.**_
 
 ## Project ideas
 
