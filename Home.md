@@ -39,6 +39,10 @@ Proposed by @bamford
 
 Or perhaps updating / repurposing / automating?
 
+### Extracting numbers from the ADS
+Proposed by Frazer Pearce
+
+Extract counts of total papers, average number of authors, average number of references (and distributions) from ADS as a function of year. Are these numbers all growing and if so, how fast?
 
 ## People and skills
 
