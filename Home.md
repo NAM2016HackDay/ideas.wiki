@@ -1,8 +1,11 @@
 # NAM 2016 Hack Day ideas
 
-**[[The Plan|the-plan]]** -- see here for places and times
+Quick link to this page: http://bit.ly/namhack
+Page on main website: https://nam2016.org/science-programme/hack-day
 
-**[NAM 2016 Hack Day](https://nam2016.org/science-programme/hack-day)** page on the main website
+## The Plan
+
+
 
 ## Intro
 
