@@ -16,41 +16,9 @@ Hack days are very flexible and un(dis?)organised affairs, so many participants 
 
 _**To edit this page you need to be [signed in](https://github.com/login) to GitHub.  If you don't already have an account, it only takes a few seconds to [create one](https://github.com/join) and access to GitHub will be useful for the Hack Day.**_
 
-## Project ideas
-
-### Refining [robo-ph](https://github.com/astrofrog/robo-ph)
-Proposed by @bamford
-
-Robo-ph is a tool (created at .Astronomy7 by @astrofrog and collaborators) that reads the daily astro-ph abstracts and creates podcasts. It already works quite nicely, but the Apple speech synthesiser's pronunciation of technical words, acronyms and maths is a bit dodgy. I suggest we create a comprehensive set of rules to refine the pronunciation of common terms, to make listening to robo-ph a more pleasurable experience.
+## [[Hack ideas]]
 
 
-### Build a Zooniverse project
-Proposed by @bamford
-
-Got a large dataset that needs looking at?  The Zooniverse now makes it easy to (build your own Citizen Science Project](https://www.zooniverse.org/lab).
-
-
-### Exploring the [ADS API](https://github.com/adsabs/adsabs-dev-api)
-Proposed by @bamford
-
-There are a huge number of things that can be done by hacking on the ADS API!
-
-
-### Contributing to [AstroPy](https://github.com/astropy)
-Proposed by @bamford
-
-Fancy contributing to AstroPy? Get help with adding features or [squashing some bugs](https://github.com/astropy/astropy/issues).
-
-
-### Adding more letters (and unicode support) to http://writing.galaxyzoo.org
-Proposed by @bamford
-
-Or perhaps updating / repurposing / automating?
-
-### Extracting numbers from the ADS
-Proposed by Frazer Pearce
-
-Extract counts of total papers, average number of authors, average number of references (and distributions) from ADS as a function of year. Are these numbers all growing and if so, how fast?
 
 ## People and skills
 
