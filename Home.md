@@ -1,11 +1,12 @@
-# NAM 2016 Hack Day ideas
-
-Quick link to this page: http://bit.ly/namhack
-Page on main website: https://nam2016.org/science-programme/hack-day
+# NAM 2016 Hack Day
 
 ## The Plan
 
-![WhiteBoardPlan](images/WhiteBoardPlan.jpg)
+![WhiteBoardPlan](https://raw.githubusercontent.com/NAM2016HackDay/ideas/master/WhiteBoardPlan.jpg)
+
+Quick link to this page: http://bit.ly/namhack
+
+Page on main website: https://nam2016.org/science-programme/hack-day
 
 ## Intro
 
@@ -54,3 +55,5 @@ Extract counts of total papers, average number of authors, average number of ref
 ## People and skills
 
 Steven Bamford (@bamford): Python, data analysis, some web technology, AWS, citizen science, Zooniverse
+
+Probably somebody else ;-)
