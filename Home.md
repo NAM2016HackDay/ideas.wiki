@@ -5,7 +5,7 @@ Page on main website: https://nam2016.org/science-programme/hack-day
 
 ## The Plan
 
-![WhiteBoardPlan](WhiteBoardPlan.jpg)
+![WhiteBoardPlan](images/WhiteBoardPlan.jpg)
 
 ## Intro
 
