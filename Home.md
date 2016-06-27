@@ -16,10 +16,4 @@ _**To edit this page you need to be [signed in](https://github.com/login) to Git
 
 ## [[Hack ideas]]
 
-
-
-## People and skills
-
-Steven Bamford (@bamford): Python, data analysis, some web technology, AWS, citizen science, Zooniverse
-
-Probably somebody else ;-)
+## [[People and skills]]
