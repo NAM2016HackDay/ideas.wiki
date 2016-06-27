@@ -1,7 +1,5 @@
 # NAM 2016 Hack Day
 
-## The Plan
-
 ![WhiteBoardPlan](https://raw.githubusercontent.com/NAM2016HackDay/ideas/master/WhiteBoardPlan.jpg)
 
 Quick link to this page: http://bit.ly/namhack
