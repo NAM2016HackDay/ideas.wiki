@@ -1,5 +1,3 @@
-# Hack ideas
-
 **Put them here...**
 
 ### Extracting numbers from the ADS
