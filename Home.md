@@ -1,8 +1,10 @@
 # NAM 2016 Hack Day ideas
 
-**[[The Plan|the-plan]]** – see here for places and times
+**[[The Plan|the-plan]]** -- see here for places and times
 
-**[NAM 2016 Hack Day](https://nam2016.org/science-programme/hack-day)**
+**[NAM 2016 Hack Day](https://nam2016.org/science-programme/hack-day)** page on the main website
+
+## Intro
 
 A hack day is what you make of it -- come with random ideas for projects, get started on something you've been wanting to try for ages, apply your skills to help others with their projects, or a bit of everything!
 
