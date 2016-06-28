@@ -14,6 +14,8 @@ Hack days are very flexible and un(dis?)organised affairs, so many participants 
 
 _**To edit these pages you need to be [signed in](https://github.com/login) to GitHub.  If you don't already have an account, it only takes a few seconds to [create one](https://github.com/join) and access to GitHub will be useful for the Hack Day.**_
 
+## [[Hack projects]]
+
 ## [[Hack ideas]]
 
 ## [[People and skills]]
