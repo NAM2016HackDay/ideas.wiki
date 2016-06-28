@@ -20,7 +20,7 @@ Or perhaps updating / repurposing / automating?
 ### Build a Zooniverse project
 Proposed by @bamford (and we've also got a few experts at NAM)
 
-Got a large dataset that needs looking at?  The Zooniverse now makes it easy to (build your own Citizen Science Project](https://www.zooniverse.org/lab).
+Got a large dataset that needs looking at?  The Zooniverse now makes it easy to [build your own Citizen Science Project](https://www.zooniverse.org/lab).
 
 
 ### Refining [robo-ph](https://github.com/astrofrog/robo-ph)
