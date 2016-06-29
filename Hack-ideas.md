@@ -1,4 +1,4 @@
-**Put them here...**
+**These were a few ideas suggested before the hack day.  What we actually did is described [[here|hack projects]].**
 
 ### Twitter Solar Sytem map
 Proposed by Matthew Allen - @UKAstroNut
@@ -39,4 +39,3 @@ There are a huge number of things that can be done by hacking on the ADS API!
 Proposed by @bamford
 
 Fancy contributing to AstroPy? Get help with adding features or [squashing some bugs](https://github.com/astropy/astropy/issues).
-
