@@ -1,5 +1,6 @@
 ## A twitter bot to simplify astronomical titles
 By Daniel Williams (@transientlunatic), vague input from Steven Bamford (@bamford), with ideas and inspiration from everyone who came along
+
 See https://github.com/NAM2016HackDay/nam-twitter
 and check it out at https://twitter.com/nambot2016
 
